@@ -50,6 +50,8 @@ Open Web Browser and type this URL:
 
 ### Test MySQL: Type below command in bash prompt
 
+    service mysql start
+
     mysql -uroot -ppassword
 
 
