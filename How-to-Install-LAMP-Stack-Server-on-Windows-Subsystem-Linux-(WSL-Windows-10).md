@@ -22,6 +22,9 @@ Update the system:
 
     sudo apt-get install lamp-server^
 
+> remember the caret (^) at the end of the command.
+
+
 add these 2 lines in /etc/apache2/apache2.conf :
 
     Servername localhost
